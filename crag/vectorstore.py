@@ -68,5 +68,5 @@ class Store:
 def load(settings: Settings) -> Store:
     path = settings.index_dir / "chroma"
     if not path.exists():
-        raise IndexNotFoundError(f"Index not found in {settings.index_dir} — run `python -m crag.ingest` first.")
+        raise IndexNotFoundError(f"Index not found in {settings.index_dir}. First run `python -m crag.ingest`.")
     return Store(_client(path).get_collection(COLLECTION), settings)

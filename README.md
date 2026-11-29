@@ -246,7 +246,7 @@ corrective-rag-langgraph/
 
 | Message | Fix |
 |---|---|
-| `Index not found ... run python -m crag.ingest first` | Run the ingest command |
+| `Index not found ...` | Run the ingest command |
 | `OPENROUTER_API_KEY is missing` | Create `.env` from `.env.example` and add your key |
 | `rate limit reached` | Wait, pick another model, or switch `LLM_PROVIDER` |
 | `The Ollama model doesn't fit in memory` | Run `ollama create rag-llama3.2 -f Modelfile` and set `OLLAMA_MODEL=rag-llama3.2` |
