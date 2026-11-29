@@ -1,0 +1,6 @@
+# Optional, for LLM_PROVIDER=ollama.
+# A copy of llama3.2:3b with a small context window, so it fits in a few GB of memory:
+#     ollama pull llama3.2:3b
+#     ollama create rag-llama3.2 -f Modelfile
+FROM llama3.2:3b
+PARAMETER num_ctx 4096

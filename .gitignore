@@ -1,0 +1,18 @@
+# secrets
+.env
+
+# generated indexes (rebuild with: python -m crag.ingest)
+index/
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
